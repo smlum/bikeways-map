@@ -809,3 +809,82 @@ issues:
     heading: 60
     other_class: major_shared_roadway
   date: '2026-11-25'
+- id: 5f14b047
+  place: longueuil
+  dataset: ccnd_2024
+  type: wrong_class
+  class: cycle_track
+  suggested_class: multi_use_path
+  source_class: piste cyclable (bidirectionnelle)
+  note: Some piste cyclable are mup
+  by: Sam
+  by_id: 575da93431a10d17
+  examples:
+  - lat: 45.521265
+    lng: -73.527034
+    heading: 83
+    segment: ccnd_2024-31245329780c
+    class: cycle_track
+    other_class: multi_use_path
+    status: differs
+    source_class: piste cyclable (bidirectionnelle)
+  date: '2026-11-25'
+- id: b8c40a45
+  place: longueuil
+  dataset: ccnd_2024
+  type: wrong_class
+  class: cycle_track
+  suggested_class: gravel_trail
+  source_class: piste cyclable (bidirectionnelle)
+  note: Small amount of piste cyclable in gravel
+  by: Sam
+  by_id: 575da93431a10d17
+  examples:
+  - lat: 45.50889
+    lng: -73.412936
+    heading: 85
+    segment: ccnd_2024-b14213618294
+    class: cycle_track
+    other_class: gravel_trail
+    status: differs
+    source_class: piste cyclable (bidirectionnelle)
+  date: '2026-11-25'
+- id: f88a14f6
+  place: longueuil
+  dataset: ccnd_2024
+  type: wrong_class
+  class: multi_use_path
+  suggested_class: gravel_trail
+  source_class: sentier polyvalent
+  note: Some mup are gravel
+  by: Sam
+  by_id: 575da93431a10d17
+  examples:
+  - lat: 45.536745
+    lng: -73.503284
+    heading: 34
+    segment: ccnd_2024-6d9d998ab9ed
+    class: multi_use_path
+    other_class: gravel_trail
+    status: differs
+    source_class: sentier polyvalent
+  date: '2026-11-25'
+- id: bb0500fd
+  place: sherbrooke
+  dataset: ccnd_2024
+  type: wrong_class
+  class: cycle_track
+  suggested_class: gravel_trail
+  source_class: piste cyclable bidirectionnelle
+  by: Sam
+  by_id: 575da93431a10d17
+  examples:
+  - lat: 45.38557
+    lng: -71.957919
+    heading: 32
+    segment: ccnd_2024-88153b6a3395
+    class: cycle_track
+    other_class: gravel_trail
+    status: differs
+    source_class: piste cyclable bidirectionnelle
+  date: '2026-11-25'
